@@ -2,13 +2,19 @@
       Repairs the Mobkey Installation
 
 ## GETTING STARTED
-You will have to change the share to the code to get it to work at your location
+You will have to change the following code to get it to work at your location.
 
+Change where the location of the good certs.
 
 `
-$MobikeyNetworkPath = '\\**Networkshare**\mobikey\certs'
+$MobikeyNetworkPath = '\\Networkshare\mobikey\certs'
 `
-   
+
+Remove or comment out the **WhatIf** at about line 40.
+
+`
+Remove-Item -Force -WhatIf
+`
 ## EXAMPLE
 `
 Repair-MobiKey
