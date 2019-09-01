@@ -11,6 +11,6 @@ Get-Help -Online Repair-MobiKey
       Place additional notes here.
 
 ## LINK
-### The code is [HERE](https://github.com/KnarrStudio/PS-Scripts/blob/master/Repair-MobiKey.ps1):
+### The code is [https://github.com/KnarrStudio/PS-Scripts/blob/master/Repair-MobiKey.ps1](https://github.com/KnarrStudio/PS-Scripts/blob/master/Repair-MobiKey.ps1):
 
 
