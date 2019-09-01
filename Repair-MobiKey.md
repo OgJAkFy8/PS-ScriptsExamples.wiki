@@ -1,11 +1,23 @@
 ## SYNOPSIS
       Repairs the Mobkey Installation
+
+## GETTING STARTED
+You will have to change the share to the code to get it to work at your location
+
+
+`
+$MobikeyNetworkPath = '\\**Networkshare**\mobikey\certs'
+`
    
 ## EXAMPLE
-      Repair-MobiKey
+`
+Repair-MobiKey
+`
 
 ## EXAMPLE Help
+`
 Get-Help -Online Repair-MobiKey
+`
          
 ## NOTES
       Place additional notes here.
