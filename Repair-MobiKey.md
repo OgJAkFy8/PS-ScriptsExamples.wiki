@@ -10,6 +10,12 @@ Change where the location of the good certs.
 $MobikeyNetworkPath = '\\Networkshare\mobikey\certs'
 `
 
+Or at line 75
+
+`
+Repair-MobiKey -MobikeyCertsPath '\\Networkshare\mobikey\certs'
+`
+
 Remove or comment out the **WhatIf** at about line 40.
 
 `
@@ -18,7 +24,9 @@ Remove-Item -Force -WhatIf
 ## EXAMPLE
 `
 Repair-MobiKey
+
 `
+
 
 ## EXAMPLE Help
 `
