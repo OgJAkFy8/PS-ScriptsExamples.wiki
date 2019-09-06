@@ -4,4 +4,5 @@ These are a collection of like scripts.  Mostly practice, because you wouldn't n
 This is a module of menus.  Load it like you would do any module and then you will have access to the specific menu.
 
 
-## ea.
+## ea.FileFolders
+This module will be used to manipulate files and or folders.
